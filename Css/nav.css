@@ -1,0 +1,62 @@
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.introduction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 84px;
+}
+.first {
+  font-size: 19px;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+.navlinks {
+  display: flex;
+  gap: 40px;
+}
+.navlinks a {
+  font-size: 15px;
+  color: var(--text-dim);
+  transition: color 0.2s;
+}
+.navlinks a:hover {
+  color: var(--text);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border: 1px solid var(--text);
+  border-radius: 9px;
+  font-size: 14px;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+  white-space: nowrap;
+}
+.btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--text);
+}
+.link-arrow svg {
+  transition: transform 0.2s;
+}
+.link-arrow:hover svg {
+  transform: translate(2px, -2px);
+}

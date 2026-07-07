@@ -1,0 +1,57 @@
+#monitoring {
+  border-top: 1px solid var(--line);
+  padding: 100px 0;
+}
+.care {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+.care h2 {
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: 36px;
+}
+.car img {
+  width: 100%;
+  border-radius: var(--radius);
+  filter: grayscale(100%);
+}
+
+.features {
+  border-left: 1px solid var(--line);
+  padding-left: 44px;
+}
+.feature {
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+.feature:last-of-type {
+  border-bottom: none;
+  margin-bottom: 32px;
+  padding-bottom: 0;
+}
+.feature-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 19px;
+  font-weight: 500;
+}
+.feature-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  color: var(--text);
+}
+.feature p {
+  margin-top: 12px;
+  margin-left: 36px;
+  color: var(--text-dim);
+  font-size: 15px;
+  line-height: 1.6;
+}

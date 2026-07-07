@@ -1,0 +1,38 @@
+#hero {
+  position: relative;
+  padding-top: 90px;
+  text-align: center;
+  overflow: hidden;
+}
+h1 {
+  font-size: clamp(48px, 8vw, 96px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+p {
+  max-width: 560px;
+  margin: 28px auto 0;
+  color: var(--text-dim);
+  font-size: 17px;
+  line-height: 1.6;
+}
+.linkarrow {
+  margin: 32px auto 0;
+  justify-content: center;
+}
+
+.hero-img {
+  position: relative;
+  margin-top: 60px;
+  width: 100%;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-img img {
+  width: 100%;
+  display: block;
+  filter: grayscale(100%) drop-shadow(0 40px 60px rgba(0, 0, 0, 0.8));
+}
