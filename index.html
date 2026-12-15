@@ -1,233 +1,264 @@
-<!DOCTYPE <!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Luxury Car Detailing</title>
-    <!--Fonts-->
+    <meta
+      name="description"
+      content="Shop premium car detailing kits and care packages, selected for a flawless finish."
+    />
+    <title>Maison Auto — Premium Car Care</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./Css/reset.css" />
     <link rel="stylesheet" href="./Css/root.css" />
-    <link rel="stylesheet" href="./Css/icons.css" />
     <link rel="stylesheet" href="./Css/nav.css" />
     <link rel="stylesheet" href="./Css/hero.css" />
     <link rel="stylesheet" href="./Css/detail.css" />
-    <link rel="stylesheet" href="./Css/monitoring.css" />
-    <link rel="stylesheet" href="./Css/book.css" />
     <link rel="stylesheet" href="./Css/footer.css" />
+    <script src="./main.js" defer></script>
   </head>
   <body>
-    <header>
-      <nav class="introduction">
-        <div class="first">LuxureDetails</div>
-        <ul class="navlinks">
-          <li><a href="#services">Services</a></li>
-          <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
+    <div class="announcement">
+      Complimentary shipping on orders over $100
+    </div>
+    <header class="site-header">
+      <nav class="introduction wrap" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Maison Auto home">
+          <span class="brand-mark" aria-hidden="true">M</span>
+          <span>MAISON <span class="brand-light">AUTO</span></span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="navlinks" id="primary-navigation">
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#benefits">Our approach</a></li>
+          <li><a href="#footer">Contact</a></li>
         </ul>
-        <a href="#contact" class="btn">Get a quote</a>
+        <a class="cart-link" href="#shop" aria-label="Shopping bag, 0 items">
+          Bag <span class="cart-count" aria-live="polite">0</span>
+        </a>
       </nav>
     </header>
+
     <main>
-      <section id="hero">
-        <h1>Luxury car detailing</h1>
-        <p>
-          Experience the prestige of a professionally detailed car, radiating
-          elegance and refinement at every turn.
-        </p>
-        <a href="#contact" class="linkarrow">
-          Let's connect
-          <span class="right-up"></span>
-        </a>
+      <!-- Hero: a focused introduction with the existing automotive photography. -->
+      <section class="hero wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Considered care for every drive</p>
+          <h1>Make every<br />mile <em>feel new.</em></h1>
+          <p class="hero-description">
+            Thoughtful detailing essentials for the cars you love and
+            the journeys ahead.
+          </p>
+          <a class="button button-light" href="#shop">
+            Explore the collection <span aria-hidden="true">↗</span>
+          </a>
+          <div class="hero-note">
+            <span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span>
+            <span>Loved by 2,000+ detailers</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="./image/hero.png"
+            alt="Polished black luxury car under studio lighting"
+          />
+          <div class="hero-caption">
+            <span>THE MAISON STANDARD</span>
+            <span>01 / 04</span>
+          </div>
+        </div>
+      </section>
 
-        <div class="hero-img">
-          <img src="./image/Subtract.png" alt="" />
-        </div>
-      </section>
-      <section id="detail">
+      <section class="shop-section" id="shop">
         <div class="wrap">
-          <div class="second">
-            <div class="eyebrow">Luxury car detailing</div>
-            <div class="second-article">
-              <h2>Love in Every Detail</h2>
-              <p>
-                Immerse yourself in luxury with our bespoke detailing packages
-                tailored to your car's unique needs.
-              </p>
-            </div>
-          </div>
-
-          <div class="cards">
-            <div class="card">
-              <img src="./image/Rectangle 5.png" alt="" />
-              <h3>Entry level detail</h3>
-              <p>
-                Treat your luxury car to a thorough hand wash and wax
-                application.
-              </p>
-              <a href="#" class="link-arrow"
-                >Learn more
-                <span class="arrow-right"></span>
-              </a>
-            </div>
-            <div class="card">
-              <img src="./image/Rectangle 6.png" alt="" />
-              <h3>Maintenance detail</h3>
-              <p>
-                Ensure your car's longevity with a periodic exterior protection
-                treatment.
-              </p>
-              <a href="#" class="link-arrow"
-                >Learn more
-                <span class="arrow-right"></span>
-              </a>
-            </div>
-            <div class="card">
-              <img src="./image/Rectangle 4.png" alt="" />
-              <h3>Full detail</h3>
-              <p>
-                Pamper your vehicle with a complete treatment, leaving no detail
-                overlooked.
-              </p>
-              <a href="#" class="link-arrow"
-                >Learn more
-                <span class="arrow-right"></span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="showreel">
-        <div class="wrap">
-          <div class="showreel-video">
-            <img src="./image/Group 363.png" alt="" />
-          </div>
-        </div>
-      </section>
-      <section id="monitoring">
-        <div class="wrap">
-          <div class="care">
+          <div class="section-heading">
             <div>
-              <h2>We will take good care of your car</h2>
-              <div class="car">
-                <img src="./image/Rectangle 7.png" alt="" />
-              </div>
+              <p class="eyebrow">The collection</p>
+              <h2>Care, made <em>exceptional.</em></h2>
             </div>
+            <p class="section-intro">
+              A considered edit of our most-loved treatments, made simple to
+              choose and a pleasure to use.
+            </p>
+          </div>
 
-            <div class="features">
-              <div class="feature">
-                <div class="feature-title">
-                  <span class="crosshair"></span>
-                  Precise work
-                </div>
-                <p>
-                  We uphold the highest standards of professionalism when
-                  servicing your vehicles.
-                </p>
-              </div>
-              <div class="feature">
-                <div class="feature-title">
-                  <span class="gem"> </span>
-                  Premium Products and Services
-                </div>
-                <p>
-                  Ensure your car's longevity with a periodic exterior
-                  protection treatment.
-                </p>
-              </div>
-              <div class="feature">
-                <div class="feature-title">
-                  <span class="shield-task"></span>
-                  High-Level Security and Privacy
-                </div>
-                <p>
-                  We understand the importance of privacy and security for their
-                  our clientele.
-                </p>
-              </div>
-
-              <a href="#contact" class="link-arrow">
-                Get a quote now
-                <span class="right-up"></span>
+          <!-- Four shoppable packages, with price and a clear action. -->
+          <div class="product-grid">
+            <article class="product-card">
+              <a class="product-image" href="#footer" aria-label="Shop The Essential">
+                <img
+                  src="./image/entry.png"
+                  alt="Black luxury car ready for an exterior hand wash"
+                  loading="lazy"
+                />
+                <span class="product-tag">BESTSELLER</span>
               </a>
-            </div>
+              <div class="product-info">
+                <div class="product-name-row">
+                  <h3>The Essential</h3>
+                  <span class="rating">★ 4.9</span>
+                </div>
+                <p>A gentle wash and a lasting, hand-finished shine.</p>
+                <div class="product-buy-row">
+                  <span class="price">$48</span>
+                  <button class="shop-button" type="button" data-add-to-cart>
+                    Shop Now <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <a class="product-image" href="#footer" aria-label="Shop The Maintainer">
+                <img
+                  src="./image/maintenance.png"
+                  alt="Dark luxury car with a glossy studio finish"
+                  loading="lazy"
+                />
+                <span class="product-tag">EVERYDAY CARE</span>
+              </a>
+              <div class="product-info">
+                <div class="product-name-row">
+                  <h3>The Maintainer</h3>
+                  <span class="rating">★ 4.8</span>
+                </div>
+                <p>Keep that just-detailed finish looking its best.</p>
+                <div class="product-buy-row">
+                  <span class="price">$72</span>
+                  <button class="shop-button" type="button" data-add-to-cart>
+                    Shop Now <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <a class="product-image" href="#footer" aria-label="Shop The Complete">
+                <img
+                  src="./image/full-detail.png"
+                  alt="Rear detail of a luxury grand touring car"
+                  loading="lazy"
+                />
+                <span class="product-tag">FULL ROUTINE</span>
+              </a>
+              <div class="product-info">
+                <div class="product-name-row">
+                  <h3>The Complete</h3>
+                  <span class="rating">★ 5.0</span>
+                </div>
+                <p>Our complete inside-and-out weekend ritual.</p>
+                <div class="product-buy-row">
+                  <span class="price">$118</span>
+                  <button class="shop-button" type="button" data-add-to-cart>
+                    Shop Now <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <a class="product-image" href="#footer" aria-label="Shop The Signature">
+                <img
+                  src="./image/showreel.png"
+                  alt="Sleek sports car reflected on a dark polished floor"
+                  loading="lazy"
+                />
+                <span class="product-tag">LIMITED EDITION</span>
+              </a>
+              <div class="product-info">
+                <div class="product-name-row">
+                  <h3>The Signature</h3>
+                  <span class="rating">★ 4.9</span>
+                </div>
+                <p>Premium protection for a finish that turns heads.</p>
+                <div class="product-buy-row">
+                  <span class="price">$156</span>
+                  <button class="shop-button" type="button" data-add-to-cart>
+                    Shop Now <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
-      <section id="book">
-        <div class="wrap">
-          <div class="book-box">
-            <img src="./image/Rectangle 12.png" alt="" />
-            <div class="content">
-              <h2>Book your luxury car detailing today</h2>
-              <p>
-                Click the link bellow. Fill out the details and we'll get back
-                to you in less than 24 hours.
-              </p>
-              <a href="#" class="link-arrow">
-                Get a quote now
-                <span class="right-up"></span>
-              </a>
-            </div>
+
+      <section class="benefits-section" id="benefits">
+        <div class="wrap benefits-inner">
+          <div>
+            <p class="eyebrow">A better kind of car care</p>
+            <h2>Made for the<br /><em>love of the drive.</em></h2>
+          </div>
+          <div class="benefit-list">
+            <article class="benefit">
+              <span class="benefit-number">01</span>
+              <div>
+                <h3>Thoughtfully selected</h3>
+                <p>Every formula is tested by detailers, then chosen to perform.</p>
+              </div>
+            </article>
+            <article class="benefit">
+              <span class="benefit-number">02</span>
+              <div>
+                <h3>Made to last</h3>
+                <p>Professional results, with less product and less waste.</p>
+              </div>
+            </article>
+            <article class="benefit">
+              <span class="benefit-number">03</span>
+              <div>
+                <h3>Here when you need us</h3>
+                <p>Real advice from people who care about your car as much as you do.</p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
     </main>
-    <footer>
+
+    <footer id="footer">
       <div class="wrap">
         <div class="footer-top">
           <div class="footer-brand">
-            <div class="logo">LuxureDetails</div>
-            <p>
-              Experience the prestige of a professionally detailed car,
-              radiating elegance and refinement at every turn.
-            </p>
+            <a class="brand" href="#home">
+              <span class="brand-mark" aria-hidden="true">M</span>
+              <span>MAISON <span class="brand-light">AUTO</span></span>
+            </a>
+            <p>Good cars deserve considered care.</p>
           </div>
-
-          <div class="footer-cols">
-            <div class="footer-col">
-              <h4>Website</h4>
-              <ul>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#about">About</a></li>
-              </ul>
+          <div class="footer-links">
+            <div>
+              <h2>Explore</h2>
+              <a href="#shop">Shop all</a>
+              <a href="#benefits">Our approach</a>
             </div>
-            <div class="footer-col">
-              <h4>Contact</h4>
-              <ul>
-                <li><a href="#contact">Get a quote</a></li>
-                <li><a href="#contact">Contact form</a></li>
-                <li><a href="mailto:hello@luxuredetails.com">Email us</a></li>
-              </ul>
-            </div>
-            <div class="footer-col">
-              <h4>Social Media</h4>
-              <ul>
-                <li><a href="#">Facebook</a></li>
-                <li><a href="#">Instagram</a></li>
-                <li><a href="#">Twitter</a></li>
-                <li><a href="#">Youtube</a></li>
-              </ul>
+            <div>
+              <h2>Get in touch</h2>
+              <a href="mailto:hello@maisonauto.example">hello@maisonauto.example</a>
+              <a href="#footer">Instagram</a>
             </div>
           </div>
         </div>
-
         <div class="footer-bottom">
-          <div class="copy">LuxureDetails © 2024</div>
-          <div class="legal">
-            <a href="#">Cookie policy</a>
-            <a href="#">Terms of service</a>
-            <a href="#">Privacy policy</a>
-          </div>
+          <span>© 2026 Maison Auto. All rights reserved.</span>
+          <span>Made for the long way home.</span>
         </div>
       </div>
     </footer>
+    <div class="cart-message" role="status" aria-live="polite"></div>
   </body>
 </html>

@@ -1,5 +1,5 @@
 #monitoring {
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--second);
   padding: 100px 0;
 }
 .care {
@@ -22,13 +22,13 @@
 }
 
 .features {
-  border-left: 1px solid var(--line);
+  border-left: 1px solid var(--second);
   padding-left: 44px;
 }
 .feature {
   padding-bottom: 28px;
   margin-bottom: 28px;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--second);
 }
 .feature:last-of-type {
   border-bottom: none;
